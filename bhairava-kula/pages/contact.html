@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Bhairava Kula</title>
+<meta name="description" content="Get in touch with Bhairava Kula.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<section class="page-hero">
+  <span class="eyebrow">Contact</span>
+  <h1>Reach out</h1>
+  <p>Questions, mentorship applications, or event proposals &mdash; we'd be glad to hear from you.</p>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <form class="form-card" data-demo>
+      <div class="form-field">
+        <label for="c-name">Name</label>
+        <input id="c-name" type="text" placeholder="Your name" required>
+      </div>
+      <div class="form-field">
+        <label for="c-email">Email</label>
+        <input id="c-email" type="email" placeholder="name@example.com" required>
+      </div>
+      <div class="form-field">
+        <label for="c-topic">I'm reaching out as</label>
+        <select id="c-topic">
+          <option>A seeker / family with a question</option>
+          <option>An Acharya or counsellor (to apply)</option>
+          <option>An event organiser</option>
+          <option>Press / partnership</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label for="c-msg">Message</label>
+        <textarea id="c-msg" rows="5" placeholder="How can we help?" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Send message</button>
+      <p class="form-note" style="display:none; margin-top:14px; color:var(--maroon); text-align:center;">&#10003; Thank you &mdash; your message has been received (demo). We'll respond by email.</p>
+    </form>
+
+    <div class="callout" style="max-width:560px; margin:24px auto 0; text-align:center;">
+      This is a demonstration form and does not send real email. Connect it to a backend or a service such as Formspree before launch.
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="../js/main.js"></script>
+</body>
+</html>

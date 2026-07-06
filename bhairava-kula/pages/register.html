@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create a Profile — Bhairava Kula</title>
+<meta name="description" content="Create a sadhaka profile on Bhairava Kula.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<section class="page-hero">
+  <span class="eyebrow">Create a profile</span>
+  <h1>Begin the path</h1>
+  <p>Share as much as you wish. Every profile is reviewed before it goes live.</p>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <form class="form-card" data-demo style="max-width:680px;">
+
+      <h3 style="margin-bottom:16px;">1 &middot; About you</h3>
+      <div class="grid grid-2" style="gap:0 18px;">
+        <div class="form-field"><label>Full name</label><input type="text" required></div>
+        <div class="form-field"><label>Age</label><input type="number" min="18" required></div>
+        <div class="form-field"><label>Profile managed by</label><select><option>Myself</option><option>Parent / family</option></select></div>
+        <div class="form-field"><label>City, State</label><input type="text" placeholder="e.g. Varanasi, UP"></div>
+        <div class="form-field"><label>Languages</label><input type="text" placeholder="e.g. Hindi, English"></div>
+        <div class="form-field"><label>Community (optional)</label><input type="text"></div>
+        <div class="form-field"><label>Gotra (optional)</label><input type="text"></div>
+        <div class="form-field"><label>Education / profession</label><input type="text"></div>
+      </div>
+
+      <h3 style="margin:22px 0 16px;">2 &middot; Sadhana &amp; lineage</h3>
+      <div class="grid grid-2" style="gap:0 18px;">
+        <div class="form-field"><label>Ishta-devata / path</label><select><option>Kaal Bhairava</option><option>Batuk Bhairava</option><option>Bhairavi / Devi</option><option>Aghora</option><option>Shakta / Kaula</option><option>Shaiva</option><option>Other</option></select></div>
+        <div class="form-field"><label>Guru parampara (optional)</label><input type="text"></div>
+        <div class="form-field"><label>Daily practice</label><input type="text" placeholder="e.g. japa, dhyana, puja"></div>
+        <div class="form-field"><label>Sadhana intensity</label><select><option>Daily / intensive</option><option>Regular</option><option>Occasional</option></select></div>
+        <div class="form-field"><label>Diksha status (self-declared)</label><select><option>Prefer not to say</option><option>Initiated</option><option>Seeking</option><option>Not yet</option></select></div>
+        <div class="form-field"><label>Interest in Garbhadhana Samskara</label><select><option>Yes</option><option>Curious</option><option>No</option></select></div>
+      </div>
+
+      <h3 style="margin:22px 0 16px;">3 &middot; Discipline &amp; lifestyle</h3>
+      <div class="grid grid-2" style="gap:0 18px;">
+        <div class="form-field"><label>Diet</label><select><option>Sattvic</option><option>Vegetarian</option><option>Vegan</option><option>Other</option></select></div>
+        <div class="form-field"><label>Observed vratas (optional)</label><input type="text" placeholder="e.g. Bhairava Ashtami"></div>
+        <div class="form-field"><label>Alcohol</label><select><option>None</option><option>Occasional</option><option>Regular</option></select></div>
+        <div class="form-field"><label>Smoking</label><select><option>None</option><option>Occasional</option><option>Regular</option></select></div>
+        <div class="form-field"><label>Sleep discipline</label><select><option>High</option><option>Moderate</option><option>Low</option></select></div>
+        <div class="form-field"><label>Willing to prepare with counselling?</label><select><option>Yes</option><option>Open to it</option><option>No</option></select></div>
+      </div>
+
+      <h3 style="margin:22px 0 16px;">4 &middot; Family &amp; intentions</h3>
+      <div class="form-field"><label>Views on children &amp; parenting</label><textarea rows="3" placeholder="How you hope to raise a dharmic family"></textarea></div>
+      <div class="form-field"><label>Preferred partner qualities</label><textarea rows="3"></textarea></div>
+
+      <h3 style="margin:22px 0 16px;">5 &middot; Account &amp; consent</h3>
+      <div class="grid grid-2" style="gap:0 18px;">
+        <div class="form-field"><label>Email</label><input type="email" required></div>
+        <div class="form-field"><label>Phone (for OTP)</label><input type="tel"></div>
+      </div>
+      <div class="form-field">
+        <label style="display:flex; gap:10px; align-items:flex-start; font-weight:400; color:var(--text-soft);">
+          <input type="checkbox" required style="width:auto; margin-top:5px;">
+          <span>I confirm I am 18+ and I accept the Terms of Use, Community Guidelines, and the disclaimers, including that this platform does not provide medical or initiatory guidance.</span>
+        </label>
+      </div>
+
+      <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Submit for verification</button>
+      <p class="form-note" style="display:none; margin-top:14px; color:var(--maroon); text-align:center;">&#10003; Received (demo). On the live platform your profile would now enter admin review before going live.</p>
+    </form>
+
+    <div class="callout warn" style="max-width:680px; margin:24px auto 0;">
+      This is a demonstration form; it does not store or transmit data. Before launch, connect it to the backend, add OTP verification, and route submissions into the admin verification queue.
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<script src="../js/main.js"></script>
+</body>
+</html>
